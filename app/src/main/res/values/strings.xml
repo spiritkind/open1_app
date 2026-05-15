@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Шлагбаум</string>
+    <string name="reset_token">Сменить токен</string>
+</resources>

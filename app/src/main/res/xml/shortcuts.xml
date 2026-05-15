@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="reset_token"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/reset_token"
+        android:shortcutLongLabel="@string/reset_token">
+        <intent
+            android:action="net.spiritkind.shlagbaum.RESET_TOKEN"
+            android:targetPackage="net.spiritkind.shlagbaum"
+            android:targetClass="net.spiritkind.shlagbaum.MainActivity" />
+    </shortcut>
+</shortcuts>
